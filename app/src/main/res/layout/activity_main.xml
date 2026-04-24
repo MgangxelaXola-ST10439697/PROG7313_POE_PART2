@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+
+    <ImageView
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:src="@drawable/logo"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Live Love Budgeting"
+        android:textColor="#43B14A"
+        android:textSize="32sp"
+        android:gravity="center"
+        android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Make budgeting feel good"
+            android:textColor="@color/black"
+            android:textSize="18dp"
+            android:gravity="center"
+            android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+    <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:backgroundTint="#43B14A"
+            android:textColor="@color/black"
+            android:padding="18dp"
+            android:layout_marginTop="32sp"
+            android:textSize="20sp"
+            android:id="@+id/login_Welcome_btn"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:backgroundTint="#9E9E9E"
+            android:textColor="@color/black"
+            android:padding="18dp"
+            android:layout_marginTop="8dp"
+            android:textSize="20sp"
+            android:id="@+id/signup_Welcome_btn"/>
+
+    </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    tools:context=".MonthlyBudget">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Min/Max Goals"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#43B14A"/>
+
+        <EditText
+            android:id="@+id/minGoal_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="64dp"
+            android:hint="MinGoal"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/maxGoal_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="MaxGoal"
+            android:minHeight="48dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/set_minGoal_btn"
+                android:layout_width="168dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#43B14A"
+                android:text="Set Min Goal"
+                android:layout_marginStart="12dp"/>
+
+            <Button
+                android:id="@+id/set_maxGoal_btn"
+                android:layout_width="168dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginStart="16dp"
+                android:backgroundTint="#43B14A"
+                android:text="Set Max Goal" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/go_to_dashboard_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Dashboard"
+            android:backgroundTint="#43B14A"
+            android:textColor="@android:color/white"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:layout_marginTop="24dp"/>
+
+
+    </LinearLayout>
+</RelativeLayout>

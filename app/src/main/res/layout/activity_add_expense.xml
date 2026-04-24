@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!--Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Expense"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#43B14A"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"/>
+
+            <!--Date -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date *"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+            <EditText
+                android:id="@+id/expense_date_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select date"
+                android:focusable="false"
+                android:clickable="true"
+                android:minHeight="48dp"
+                android:layout_marginBottom="16dp"/>
+
+
+            <!-- Start Time -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Start Time *"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+            <EditText
+                android:id="@+id/expense_start_time_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select start time"
+                android:focusable="false"
+                android:clickable="true"
+                android:minHeight="48dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- End Time -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="End Time *"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+            <EditText
+                android:id="@+id/expense_end_time_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Select end time"
+                android:focusable="false"
+                android:clickable="true"
+                android:minHeight="48dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description *"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+            <EditText
+                android:id="@+id/expense_description_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="What was this expense for?"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:minHeight="48dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Category -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Category"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+            <Spinner
+                android:id="@+id/expense_category_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Amount-->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Amount (R) *"
+                    android:textSize="14sp"
+                    android:textColor="#555555"/>
+
+            <EditText
+                android:id="@+id/expense_amount_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="0.00"
+                android:inputType="numberDecimal"
+                android:minHeight="48dp"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Attach Photo-->
+
+            <!-- Photo Preview-->
+            <Button
+                android:id="@+id/expense_attach_photo_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:backgroundTint="#9E9E9E"
+                android:text="Attach Photo (Optional)"
+                android:textColor="@color/white" />
+
+            <ImageView
+                android:id="@+id/expense_photo_preview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                android:layout_marginBottom="24dp"
+                android:background="#EEEEEE"/>
+
+            <!-- Save Button-->
+            <Button
+                android:id="@+id/expense_save_btn"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="32dp"
+                android:backgroundTint="#43B14A"
+                android:padding="12dp"
+                android:text="Save Expense"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
